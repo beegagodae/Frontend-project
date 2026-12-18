@@ -1,0 +1,379 @@
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Nunito', sans-serif;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+}
+
+p {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* Navigation */
+header {
+    background-color: #123c69;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f4c542;
+}
+
+/* Hamburger menu button */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+/* The three hamburger lines */
+.menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background-color: white;
+    margin: 6px 0;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+/* Homepage */
+.hero {
+    color: white;
+    text-align: center;
+    padding: 300px 20px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('images\ 2.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.white-text {
+    color: white;
+    font-family: 'Nunito', sans-serif;
+}
+
+/* Buttons */
+.btn {
+    font-family: 'Poppins', sans-serif;
+    display: inline-block;
+    background-color: #f4c542;
+    color: #123c69;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #e0ad20;
+}
+
+/* Sections */
+section {
+    padding: 50px 8%;
+}
+
+section h2 {
+    color: #123c69;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Subject tabs */
+.tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.tab-btn {
+    background-color: #ddd;
+    padding: 12px 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.tab-btn:hover,
+.tab-btn.active {
+    background-color: #123c69;
+    color: white;
+}
+
+.subject-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ccc;
+    text-align: center;
+    min-height: 100px;
+}
+
+.SubjectParagraph {
+    text-align: center;
+}
+
+/* Timetable */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    font-family: 'Nunito', sans-serif;
+}
+
+th,
+td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background-color: #123c69;
+    color: white;
+}
+
+/* Tuition fees */
+.fee-box {
+    display: inline-block;
+    background-color: white;
+    padding: 20px;
+    margin: 10px;
+    width: 230px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.fee-box h3 {
+    color: #1769aa;
+}
+
+/* About */
+#about {
+    background-color: #e8f1fa;
+}
+
+.about-text {
+    font-family: 'Nunito', sans-serif;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #444;
+    padding: 50px;
+}
+
+#about ul {
+    margin: 15px 40px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #333;
+}
+
+.hidden-text {
+    display: none;
+}
+
+#readMoreBtn {
+    background-color: #6c98c7;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+#readMoreBtn:hover {
+    background-color: #0056b3;
+}
+
+.teaching-method {
+    padding-left: 50px;
+}
+
+/* Registration form */
+form {
+    max-width: 550px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form textarea {
+    height: 100px;
+}
+
+form button {
+    margin-top: 20px;
+}
+
+#formMessage {
+    text-align: center;
+    margin-top: 15px;
+    color: green;
+}
+
+/* Footer */
+footer {
+    background-color: #123c69;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* DEFAULT: DESKTOP VIEW */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header nav {
+    display: flex;
+    flex-direction: row;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.desktop-name {
+    display: inline;
+}
+
+.mobile-name {
+    display: none;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    header nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    header nav.active {
+        display: flex;
+        text-align: center;
+    }
+
+    .desktop-name {
+        display: none;
+    }
+
+    .mobile-name {
+        display: inline;
+        font-size: 18px;
+        color: #f4c542;
+    }
+
+/* Homepage heading */
+
+.hero h1 {
+    font-size: 27px;
+}
+
+/* Section spacing */
+
+section {
+    padding: 35px 5%;
+}
+
+/* Timetable */
+
+table {
+    font-size: 13px;
+}
+
+th,
+td {
+    padding: 8px;
+}
+
+/* Tuition fee boxes */
+
+.fee-box {
+    width: 100%;
+    margin: 10px 0;
+}
+}
